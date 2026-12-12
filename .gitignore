@@ -1,0 +1,18 @@
+# data and local database (rebuilt by the loader)
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt build output
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# OS / editor
+.DS_Store
+.vscode/
